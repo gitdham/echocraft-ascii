@@ -1,0 +1,18 @@
+# Local TouchDesigner iterations and backups
+Backup/
+EchoAscii.[0-9]*.toe
+*.toe.autosave
+*.toe.lock
+*.toe.tmp
+
+# Local AI session transcripts
+session-*.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
